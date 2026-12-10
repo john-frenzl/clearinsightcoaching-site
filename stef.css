@@ -124,7 +124,7 @@ a:active { text-decoration: none; }
 /* ---------- Home ---------- */
 .home-hero { position: relative; display: flex; align-items: center; min-height: 585px; background: #31402c url(img/home-hero-bg.webp) center / cover no-repeat; overflow: hidden; }
 .home-hero .panel { position: relative; z-index: 2; width: min(697px, 52%); background: rgba(3,27,81,.8); border-radius: 0 20px 20px 0; color: var(--white); padding: 40px 40px 40px var(--gutter); }
-.home-hero h1 { font-weight: 700; font-size: clamp(35.2px, 4vw, 57.6px); line-height: 1.03; }
+.home-hero h1 { font-weight: 700; font-size: clamp(35.2px, 4vw, 57.6px); line-height: .95; }
 .home-hero .panel p { font-size: clamp(16.8px, 1.68vw, 24px); line-height: 1; margin-top: 32px; }
 .home-hero .stef { position: absolute; right: 0; bottom: 0; width: min(620px, 47%); aspect-ratio: 900 / 733; }
 .home-hero .stef img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
@@ -316,4 +316,4 @@ textarea.field { min-height: 224px; resize: vertical; }
 
 /* ---------- Glasses on/off animation ---------- */
 @media (max-width: 520px) { .phone span { display: none; } .phone { padding: 10px 12px; } .phone svg { width: 22px; height: 22px; } }
-.home-hero h1 .disc { display: block; color: var(--orange); font-family: var(--merri); font-weight: 900; font-size: 1.75em; line-height: 1; margin-bottom: .08em; }
+.home-hero h1 .disc { display: block; color: var(--orange); font-family: var(--merri); font-weight: 900; font-size: 1.75em; line-height: .82; margin-bottom: 0; }
