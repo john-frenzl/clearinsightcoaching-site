@@ -255,9 +255,13 @@ a:active { text-decoration: none; }
 .schedule-hero .hero-title { bottom: auto; top: clamp(150px, 18vw, 264px); padding-top: 22px; padding-bottom: 50px; }
 .schedule-top { padding-top: clamp(110px, 10vw, 130px); }
 .schedule-top .h2 { max-width: 1128px; margin-bottom: 36px; }
-.schedule-grid { display: grid; grid-template-columns: minmax(0, 620px) minmax(0, 534px); gap: 64px; justify-content: space-between; align-items: start; padding-bottom: 120px; }
+.schedule-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; align-items: start; padding-bottom: 120px; }
+.schedule-grid .msg-box { grid-column: span 2; }
+.msg-box .msg-title { font-weight: 900; font-size: clamp(19.2px, 1.6vw, 22.4px); line-height: 1.4; margin-bottom: 18px; color: var(--ink); }
+.schedule-grid .pay-col { margin-top: 0; padding: 25px clamp(20px, 2.4vw, 32px) 30px; border-top: 0; background: #cfcfcf; border-radius: 6px; }
+.pay-col h3 { font-weight: 900; font-size: 21.6px; line-height: 40px; }
 .kicker { font-weight: 900; font-size: clamp(17.6px, 1.52vw, 21.6px); line-height: 1.45; margin-bottom: 18px; max-width: 566px; }
-@media (max-width: 1000px) { .schedule-grid { grid-template-columns: 1fr; } }
+@media (max-width: 1000px) { .schedule-grid { grid-template-columns: 1fr; } .schedule-grid .msg-box { grid-column: auto; } }
 
 .booker { border-left: 1px solid #d9d9d9; padding: 8px 0 8px 22px; font-family: var(--lato); }
 .booker h3 { font-size: 16px; font-weight: 700; color: var(--navy); margin-bottom: 18px; }
