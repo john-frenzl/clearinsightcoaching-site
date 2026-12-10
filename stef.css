@@ -316,3 +316,4 @@ textarea.field { min-height: 224px; resize: vertical; }
 
 /* ---------- Glasses on/off animation ---------- */
 @media (max-width: 520px) { .phone span { display: none; } .phone { padding: 10px 12px; } .phone svg { width: 22px; height: 22px; } }
+.home-hero h1 .disc { display: block; color: var(--orange); font-family: var(--inter); font-weight: 900; font-size: 1.45em; letter-spacing: .08em; text-transform: uppercase; line-height: 1; margin-bottom: .08em; }
