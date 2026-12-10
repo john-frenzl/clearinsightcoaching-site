@@ -155,12 +155,12 @@ a:active { text-decoration: none; }
 }
 
 /* ---------- About ---------- */
-.about-hero { position: relative; height: 48.66vw; background: #374a35 url(img/about-hero.webp) center / cover no-repeat; overflow: hidden; }
+.about-hero { position: relative; height: 38.93vw; background: #374a35 url(img/about-hero.webp) center 65% / cover no-repeat; overflow: hidden; }
 .about-hero .closeup { position: absolute; left: 61.6vw; top: 3.33vw; width: 29.5vw; height: auto; }
-.about-hero .panel { position: absolute; z-index: 2; left: 0; top: 9.5vw; width: min(813px, 58%); background: rgba(3,27,81,.8); border-radius: 0 9px 9px 0; color: var(--white); padding: 52px 56px 52px var(--gutter); }
+.about-hero .panel { position: absolute; z-index: 2; left: 0; top: 5vw; width: min(813px, 58%); background: rgba(3,27,81,.8); border-radius: 0 9px 9px 0; color: var(--white); padding: 52px 56px 52px var(--gutter); }
 .about-hero h1 { font-weight: 700; font-size: clamp(44.8px, 5.84vw, 84px); line-height: .9; margin-bottom: 26px; }
 .about-hero .panel p { font-size: clamp(15.2px, 1.56vw, 22.4px); line-height: 1.43; }
-.about-hero .btn { position: absolute; z-index: 3; left: 64vw; top: 40vw; font-size: 24.8px; padding: 8px 26px; border-radius: 7px; }
+.about-hero .btn { position: absolute; z-index: 3; left: 64vw; top: 31vw; font-size: 24.8px; padding: 8px 26px; border-radius: 7px; }
 .about-hero .btn img { width: 29px; height: 31px; }
 .about-tab-row { position: relative; height: 0; z-index: 4; }
 .about-tab-row .tab { position: absolute; top: -44px; left: max(16px, 16%); }
