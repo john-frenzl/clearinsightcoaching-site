@@ -36,12 +36,15 @@ h1, h2, h3, p, ul { margin: 0; }
 a:active { text-decoration: none; }
 .nav a.nav-cta { background: var(--stone); }
 .nav a.nav-cta:hover { background: #c9c8c4; }
+.phone { display: inline-flex; align-items: center; gap: 6px; padding: 10px; border-radius: 3px; font-size: 13.44px; font-weight: 700; color: var(--navy); text-decoration: none; white-space: nowrap; }
+.phone:hover { background: #efeeec; }
 .nav-toggle { display: none; margin-left: auto; background: none; border: 0; padding: 10px; cursor: pointer; }
 .nav-toggle span { display: block; width: 26px; height: 2px; background: var(--ink); margin: 6px 0; transition: transform .2s, opacity .2s; }
 @media (max-width: 1180px) { .tagline { display: none; } }
 @media (max-width: 900px) {
   .site-header { gap: 0; padding-right: 8px; }
-  .nav-toggle { display: block; }
+  .nav-toggle { display: block; margin-left: 0; }
+  .phone { margin-left: auto; font-size: 15px; }
   .nav { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; align-items: stretch; gap: 0; background: var(--white); padding: 8px 16px 16px; box-shadow: 0 10px 20px rgba(0,0,0,.12); }
   .nav.open { display: flex; }
   .nav a { font-size: 16.32px; padding: 12px 10px; }
@@ -298,7 +301,7 @@ textarea.field { min-height: 224px; resize: vertical; }
 .pay-venmo { background: #008cff; color: #fff; }
 
 /* ---------- Footer ---------- */
-.site-footer { --fbg: #f1f0ed; background: var(--fbg); color: var(--ink); padding: 40px 0 22px; border-top: 4px solid var(--orange); }
+.site-footer { --fbg: #f1f0ed; background: var(--fbg); color: var(--ink); padding: 0 0 22px; border-top: 4px solid var(--orange); }
 .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 28px; flex-wrap: wrap; }
 .footer-brand img { width: 110px; height: auto; }
 .footer-brand span { left: 82px; top: 22px; }
@@ -312,3 +315,4 @@ textarea.field { min-height: 224px; resize: vertical; }
 @media (max-width: 760px) { .footer-inner { flex-direction: column; text-align: center; } .footer-nav { justify-content: center; } }
 
 /* ---------- Glasses on/off animation ---------- */
+@media (max-width: 520px) { .phone span { display: none; } .phone { padding: 10px 12px; } .phone svg { width: 22px; height: 22px; } }
