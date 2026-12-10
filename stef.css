@@ -151,12 +151,12 @@ a:active { text-decoration: none; }
 }
 
 /* ---------- About ---------- */
-.about-hero { position: relative; height: 55.2vw; background: #374a35 url(img/about-hero-bare.webp) -17.64vw -10.97vw / 136.1vw 66.1vw no-repeat; overflow: hidden; }
+.about-hero { position: relative; height: 48.66vw; background: #374a35 url(img/about-hero.webp) center / cover no-repeat; overflow: hidden; }
 .about-hero .closeup { position: absolute; left: 61.6vw; top: 3.33vw; width: 29.5vw; height: auto; }
-.about-hero .panel { position: absolute; z-index: 2; left: 0; top: 11.9vw; width: min(813px, 58%); background: rgba(3,27,81,.8); border-radius: 0 9px 9px 0; color: var(--white); padding: 52px 56px 52px var(--gutter); }
+.about-hero .panel { position: absolute; z-index: 2; left: 0; top: 9.5vw; width: min(813px, 58%); background: rgba(3,27,81,.8); border-radius: 0 9px 9px 0; color: var(--white); padding: 52px 56px 52px var(--gutter); }
 .about-hero h1 { font-weight: 700; font-size: clamp(44.8px, 5.84vw, 84px); line-height: .9; margin-bottom: 26px; }
 .about-hero .panel p { font-size: clamp(15.2px, 1.56vw, 22.4px); line-height: 1.43; }
-.about-hero .btn { position: absolute; z-index: 3; left: 67.6vw; top: 44.8vw; font-size: 24.8px; padding: 8px 26px; border-radius: 7px; }
+.about-hero .btn { position: absolute; z-index: 3; left: 64vw; top: 40vw; font-size: 24.8px; padding: 8px 26px; border-radius: 7px; }
 .about-hero .btn img { width: 29px; height: 31px; }
 .about-tab-row { position: relative; height: 0; z-index: 4; }
 .about-tab-row .tab { position: absolute; top: -67px; left: max(16px, 16%); }
@@ -182,7 +182,7 @@ a:active { text-decoration: none; }
 .badges img:nth-child(2) { width: 377px; }
 .badges img:nth-child(3) { width: 120px; }
 @media (max-width: 900px) {
-  .about-hero { height: auto; padding: 32px 0 120px; background-position: 70% 30%; background-size: cover; }
+  .about-hero { height: auto; padding: 32px 0 120px; background-position: 72% 30%; background-size: cover; }
   .about-hero .closeup { display: none; }
   .about-hero .panel { position: relative; top: auto; width: calc(100% - 16px); padding-right: 24px; }
   .about-hero .btn { position: relative; left: auto; top: auto; margin: 28px 0 0 var(--gutter); font-size: 17.6px; }
@@ -308,7 +308,3 @@ textarea.field { min-height: 224px; resize: vertical; }
 @media (max-width: 760px) { .footer-inner { flex-direction: column; text-align: center; } .footer-nav { justify-content: center; } }
 
 /* ---------- Glasses on/off animation ---------- */
-.about-hero::after { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; background: inherit; background-image: url(img/about-hero.webp); }
-.about-hero::after { animation: glasses 7s ease-in-out infinite; }
-@keyframes glasses { 0%, 40% { opacity: 1; } 50%, 90% { opacity: 0; } 100% { opacity: 1; } }
-@media (prefers-reduced-motion: reduce) { .about-hero::after { animation: none; opacity: 1; } }
