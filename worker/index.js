@@ -8,6 +8,11 @@ const DAY = 86400000;
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    // Google Search Console verification file: serve it as-is (the asset server would 307 it to the extensionless URL).
+    if (/^\/google[0-9a-f]+\.html$/.test(url.pathname)) {
+      const file = await env.ASSETS.fetch(new Request(new URL(url.pathname.replace(/\.html$/, ""), url), request));
+      return new Response(file.body, { status: file.status, headers: { "content-type": "text/html; charset=utf-8" } });
+    }
     if (url.pathname.startsWith("/api/stef/")) {
       try {
         return await stefApi(request, env, url);
