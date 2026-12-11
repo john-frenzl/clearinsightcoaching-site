@@ -256,6 +256,10 @@ a:active { text-decoration: none; }
 /* ---------- Schedule ---------- */
 .schedule-hero { height: clamp(260px, 27vw, 383px); }
 .schedule-hero > img { object-position: center top; }
+.sky-clouds { position: absolute; inset: 0; overflow: hidden; pointer-events: none; -webkit-mask-image: linear-gradient(to bottom, #000 0, #000 4.4vw, transparent 7.2vw); mask-image: linear-gradient(to bottom, #000 0, #000 4.4vw, transparent 7.2vw); }
+.sky-clouds > div { position: absolute; top: 0; left: 0; width: calc(100% + 150vw); height: 26.25vw; background: url(img/clouds.webp) left top / 150vw 26.25vw repeat-x; opacity: 1; animation: sky-drift 300s linear infinite; will-change: transform; }
+@keyframes sky-drift { from { transform: translateX(0); } to { transform: translateX(-150vw); } }
+@media (prefers-reduced-motion: reduce) { .sky-clouds > div { animation: none; } }
 .schedule-hero .hero-title { bottom: auto; top: clamp(150px, 18vw, 264px); padding-top: 22px; padding-bottom: 50px; }
 .schedule-top { padding-top: clamp(110px, 10vw, 130px); }
 .schedule-top .h2 { max-width: 1128px; margin-bottom: 36px; }
