@@ -133,6 +133,10 @@ a:active { text-decoration: none; }
 .home-tab-row { position: relative; height: 0; z-index: 49; }
 .home-tab-row .tab { position: absolute; top: -44px; left: max(16px, calc(14% - 0px)); }
 .home-intro { padding: 150px 0; }
+/* Desktop only: background photos stay put while the page scrolls (parallax feel). Touch devices skip it. */
+@media (min-width: 901px) and (hover: hover) and (pointer: fine) {
+  .home-hero, .quote-band.home { background-attachment: fixed; }
+}
 .pill { background: rgba(217,217,217,.73); border-radius: 20px; padding: 30px; text-align: center; color: var(--navy); font-weight: 700; font-size: clamp(20.8px, 2.24vw, 32px); line-height: 1.1; }
 .home-intro .features { margin: 57px 0 50px; }
 .home-intro .feature p { max-width: 260px; }
