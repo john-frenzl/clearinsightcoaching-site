@@ -102,7 +102,7 @@ a:active { text-decoration: none; }
 .quote-band::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(47deg, rgba(0,0,0,.2) 44%, rgba(0,0,0,0) 75%); }
 .quote-band img { width: 168px; height: auto; margin: 0 auto 34px; }
 .quote-band blockquote { margin: 0 auto; max-width: 983px; font-family: var(--merri); font-weight: 900; font-size: clamp(16.8px, 1.76vw, 24.8px); line-height: 1.45; text-shadow: 0 4px 4px #000; }
-.quote-band.home { background-image: url(img/forest.webp); padding: 0 var(--gutter) clamp(80px, 14vw, 200px); }
+.quote-band.home { background-image: url(img/forest.webp); background-position: right center; padding: 0 var(--gutter) clamp(80px, 14vw, 200px); }
 .quote-band.home::before { background: linear-gradient(61deg, rgba(0,0,0,.2) 44%, rgba(0,0,0,0) 75%); }
 .quote-band.home img { margin-bottom: clamp(60px, 9vw, 130px); }
 .quote-band.home blockquote { font-size: clamp(19.2px, 2.24vw, 32px); line-height: 1.25; }
@@ -136,6 +136,7 @@ a:active { text-decoration: none; }
 /* Desktop only: background photos stay put while the page scrolls (parallax feel). Touch devices skip it. */
 @media (min-width: 901px) and (hover: hover) and (pointer: fine) {
   .home-hero, .quote-band.home { background-attachment: fixed; }
+  .home-orange::before { background-attachment: fixed; }
 }
 .pill { background: rgba(217,217,217,.73); border-radius: 20px; padding: 30px; text-align: center; color: var(--navy); font-weight: 700; font-size: clamp(20.8px, 2.24vw, 32px); line-height: 1.1; }
 .home-intro .features { margin: 57px 0 50px; }
