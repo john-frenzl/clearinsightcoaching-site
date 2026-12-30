@@ -67,7 +67,8 @@ a:active { text-decoration: none; }
 
 /* ---------- Page hero (inner pages) ---------- */
 .hero { position: relative; height: clamp(300px, 39vw, 560px); background: #2a3b2f; }
-.hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.hero-media { position: absolute; inset: 0; overflow: hidden; }
+.hero > img, .hero-media > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .hero-title { position: absolute; left: 0; bottom: -46px; z-index: 2; background: rgba(3,27,81,.8); border-radius: 0 9px 9px 0; padding: 30px 56px 34px var(--gutter); max-width: calc(100% - 16px); }
 .hero-title h1 { color: var(--white); font-weight: 700; font-size: clamp(38.4px, 5.84vw, 84px); line-height: 1.05; }
 .hero + .after-hero, .hero + .wrap > .after-hero { padding-top: clamp(80px, 8vw, 116px); }
@@ -98,7 +99,7 @@ a:active { text-decoration: none; }
 .bullets b { font-weight: 900; }
 
 /* ---------- Quote band ---------- */
-.quote-band { position: relative; isolation: isolate; color: var(--white); text-align: center; background: #20311f url(img/forest-flip.webp) center / cover no-repeat; padding: 0 var(--gutter) 46px; }
+.quote-band { position: relative; isolation: isolate; color: var(--white); text-align: center; background: #20311f url(img/forest-flip.webp) left center / cover no-repeat; padding: 0 var(--gutter) 46px; }
 .quote-band::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(47deg, rgba(0,0,0,.2) 44%, rgba(0,0,0,0) 75%); }
 .quote-band img { width: 168px; height: auto; margin: 0 auto 34px; }
 .quote-band blockquote { margin: 0 auto; max-width: 983px; font-family: var(--merri); font-weight: 900; font-size: clamp(16.8px, 1.76vw, 24.8px); line-height: 1.45; text-shadow: 0 4px 4px #000; }
@@ -134,10 +135,6 @@ a:active { text-decoration: none; }
 .home-tab-row .tab { position: absolute; top: -44px; left: max(16px, calc(14% - 0px)); }
 .home-intro { padding: 150px 0; }
 /* Desktop only: background photos stay put while the page scrolls (parallax feel). Touch devices skip it. */
-@media (min-width: 901px) and (hover: hover) and (pointer: fine) {
-  .home-hero, .quote-band.home { background-attachment: fixed; }
-  .home-orange::before { background-attachment: fixed; }
-}
 .pill { background: rgba(217,217,217,.73); border-radius: 20px; padding: 30px; text-align: center; color: var(--navy); font-weight: 700; font-size: clamp(20.8px, 2.24vw, 32px); line-height: 1.1; }
 .home-intro .features { margin: 57px 0 50px; }
 .home-intro .feature p { max-width: 260px; }
@@ -328,3 +325,15 @@ textarea.field { min-height: 224px; resize: vertical; }
 @media (max-width: 520px) { .phone span { display: none; } .phone { padding: 10px 12px; } .phone svg { width: 22px; height: 22px; } }
 .home-hero h1 .disc { display: block; color: var(--orange); font-family: var(--merri); font-weight: 900; font-size: 1.75em; line-height: .82; margin-bottom: 0; }
 @media (min-width: 901px) and (max-width: 1080px) { .site-header { gap: 16px; } .nav { gap: 2px; } .nav a { padding: 10px 7px; } }
+
+/* ---------- Desktop only: background images stay put while the page scrolls ----------
+   Phones/tablets skip it (iOS ignores fixed backgrounds and it janks on touch). Hero <img>s
+   get the same look by pinning the image to the viewport inside a clipped box.
+   Left out on purpose: About hero (Stef's face would slide out of frame) and Schedule hero
+   (its drifting clouds are lined up with the sky). */
+@media (min-width: 901px) and (hover: hover) and (pointer: fine) {
+  .home-hero, .quote-band { background-attachment: fixed; }
+  .orange::before, .topo-box::before { background-attachment: fixed; }
+  .hero-media { clip-path: inset(0); }
+  .hero-media > img { position: fixed; top: 0; left: 0; width: 100%; height: 100vh; }
+}
